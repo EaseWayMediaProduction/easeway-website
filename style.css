@@ -99,9 +99,13 @@ footer{flex-direction:column;gap:24px}
 .work:hover strong{text-decoration:underline;text-underline-offset:4px}
 .work span{letter-spacing:0}
 h1.long{font-size:5vw;letter-spacing:.04em}
+@media(min-width:761px) and (max-width:1180px){
+ .scene[data-image="crab.webp"]{background-size:max(100%,940px) auto;background-position:90% 30%}
+ .scene[data-image="crab.webp"]:after{background:linear-gradient(90deg,#031629ee,#06192e99 35%,transparent 65%),linear-gradient(#071c30 7%,transparent 27%,transparent 64%,#071c30 85%)}
+}
 @media(max-width:760px){
  h1.long{font-size:min(10.5vw,50px)}
- .scene[data-image="crab.webp"]{background-position:93% center;height:min(63%,104vw)}
+ .scene[data-image="crab.webp"]{background-position:95% center;height:min(63%,98vw)}
  .scene[data-image="bird.webp"]{background-position:88% center}
  .scene[data-image="coin.webp"],.scene[data-image="frogs.webp"]{background-position:72% center}
  footer div{flex-wrap:wrap;justify-content:center}
